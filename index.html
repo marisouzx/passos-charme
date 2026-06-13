@@ -15,7 +15,6 @@
   html { scroll-behavior: smooth; }
   body { font-family: 'Jost', sans-serif; background: var(--cream); color: var(--text); overflow-x: hidden; }
 
-  /* ── NAV ── */
   nav {
     position: fixed; top: 0; left: 0; right: 0; z-index: 200;
     display: flex; align-items: center; justify-content: space-between;
@@ -79,7 +78,6 @@
   }
   .mobile-menu a:hover { color: var(--terracota); }
 
-  /* ── HERO ── */
   .hero { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; padding-top: 56px; overflow: hidden; }
   .hero-left { display: flex; flex-direction: column; justify-content: center; padding: 80px 60px 80px 80px; }
   .hero-tag { font-size: .68rem; letter-spacing: .22em; text-transform: uppercase; color: var(--brown-light); margin-bottom: 24px; display: flex; align-items: center; gap: 12px; }
@@ -100,7 +98,6 @@
   .hero-badge-sub { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.5rem; color: var(--brown-light); }
   .hero-badge-tag { font-size: .58rem; letter-spacing: .2em; text-transform: uppercase; color: rgba(245,240,232,.5); margin-top: 4px; text-align: center; padding: 0 20px; }
 
-  /* ── SEÇÃO ── */
   section { padding: 80px 80px; }
   section:nth-child(even) { background: var(--white); }
   .section-header { text-align: center; margin-bottom: 56px; }
@@ -109,23 +106,21 @@
   .section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 3.5vw, 3.2rem); font-weight: 400; color: var(--olive-dark); line-height: 1.1; }
   .section-title em { font-style: italic; color: var(--brown); }
 
-  /* ── LANÇAMENTOS ── */
   .lancamentos-banner { background: linear-gradient(135deg, var(--olive-dark), var(--olive)); border-radius: 4px; padding: 48px 48px; display: grid; grid-template-columns: repeat(4,1fr); gap: 24px; position: relative; overflow: hidden; }
   .lancamentos-banner::before { content: 'NOVO'; font-family: 'Cormorant Garamond', serif; font-size: 14rem; font-weight: 300; color: rgba(255,255,255,.03); position: absolute; top: -20px; right: -20px; line-height: 1; pointer-events: none; }
   .launch-card { background: rgba(245,240,232,.08); border: 1px solid rgba(245,240,232,.15); border-radius: 3px; padding: 28px 20px; transition: background .25s, transform .25s; cursor: pointer; }
   .launch-card:hover { background: rgba(245,240,232,.15); transform: translateY(-3px); }
-  .launch-icon { font-size: 1.8rem; margin-bottom: 14px; }
+  .launch-icon { font-size: 1.8rem; margin-bottom: 14px; display: flex; align-items: center; }
   .launch-name { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; color: var(--cream); margin-bottom: 6px; }
   .launch-price { font-size: .82rem; color: var(--brown-light); margin-bottom: 14px; }
   .launch-badge { display: inline-block; background: var(--terracota); color: white; font-size: .58rem; letter-spacing: .1em; text-transform: uppercase; padding: 3px 8px; border-radius: 1px; margin-bottom: 10px; }
   .launch-add-btn { background: rgba(245,240,232,.15); border: 1px solid rgba(245,240,232,.25); color: var(--cream); font-family: 'Jost', sans-serif; font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; padding: 8px 14px; border-radius: 2px; cursor: pointer; transition: background .2s; margin-top: 8px; display: block; width: 100%; }
   .launch-add-btn:hover { background: rgba(245,240,232,.25); }
 
-  /* ── GRID ── */
   .products-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
   .product-card { background: var(--white); border-radius: 3px; overflow: hidden; cursor: pointer; transition: transform .3s, box-shadow .3s; border: 1px solid rgba(139,99,72,.08); }
   .product-card:hover { transform: translateY(-5px); box-shadow: 0 20px 48px rgba(58,50,40,.1); }
-  .card-image { height: 240px; display: flex; align-items: center; justify-content: center; font-size: 4.5rem; position: relative; overflow: hidden; }
+  .card-image { height: 240px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
   .color-cream { background: #e8e0d0; } .color-olive { background: var(--olive); } .color-terra { background: #c8856a; } .color-beige { background: #d4b896; } .color-brown { background: #a07850; } .color-sage { background: #8a9470; }
   .card-body { padding: 22px; }
   .card-category { font-size: .63rem; letter-spacing: .18em; text-transform: uppercase; color: var(--brown-light); margin-bottom: 6px; }
@@ -136,7 +131,6 @@
   .card-btn { width: 36px; height: 36px; background: var(--olive); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.1rem; cursor: pointer; transition: background .2s, transform .2s; border: none; flex-shrink: 0; }
   .card-btn:hover { background: var(--terracota); transform: scale(1.1); }
 
-  /* ── SOBRE ── */
   .sobre-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
   .sobre-text .section-tag { justify-content: flex-start; } .sobre-text .section-tag::before { display: none; } .sobre-text .section-title { text-align: left; }
   .sobre-desc { font-size: .88rem; line-height: 1.9; color: var(--text-light); margin: 22px 0 32px; }
@@ -152,20 +146,18 @@
   .sobre-brand em { font-style: italic; color: var(--brown-light); }
   .sobre-tagline { font-size: .65rem; letter-spacing: .22em; text-transform: uppercase; color: rgba(245,240,232,.4); }
 
-  /* ── PALETA ── */
   .paleta { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin: 36px 0 0; }
   .cor { display: flex; flex-direction: column; align-items: center; gap: 8px; cursor: default; }
   .cor-chip { width: 64px; height: 64px; border-radius: 50%; transition: transform .2s, box-shadow .2s; }
   .cor:hover .cor-chip { transform: scale(1.1); box-shadow: 0 8px 24px rgba(0,0,0,.15); }
   .cor-label { font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--text-light); }
 
-  /* ── CONTATO ── */
   .contato-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
   .contato-info h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--olive-dark); margin-bottom: 8px; }
   .contato-info p { font-size: .84rem; color: var(--text-light); line-height: 1.7; margin-bottom: 28px; }
   .contato-link { display: flex; align-items: center; gap: 14px; padding: 16px 20px; background: var(--cream); border: 1px solid var(--beige); border-radius: 3px; text-decoration: none; color: var(--text); transition: all .2s; margin-bottom: 10px; }
   .contato-link:hover { border-color: var(--olive); background: var(--white); transform: translateX(4px); }
-  .contato-link-icon { width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
+  .contato-link-icon { width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .bg-green { background: #25D366; } .bg-insta { background: linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); }
   .contato-link-text strong { display: block; font-size: .84rem; color: var(--olive-dark); margin-bottom: 2px; }
   .contato-link-text span { font-size: .73rem; color: var(--text-light); }
@@ -176,7 +168,6 @@
   .form-submit { width: 100%; padding: 15px; background: var(--olive-dark); color: var(--white); font-family: 'Jost', sans-serif; font-size: .76rem; letter-spacing: .16em; text-transform: uppercase; border: none; border-radius: 2px; cursor: pointer; transition: background .2s; }
   .form-submit:hover { background: var(--terracota); }
 
-  /* ── FOOTER ── */
   footer { background: var(--olive-dark); padding: 52px 80px 28px; color: rgba(245,240,232,.6); }
   .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; padding-bottom: 36px; border-bottom: 1px solid rgba(245,240,232,.1); margin-bottom: 28px; }
   .footer-brand-name { font-family: 'Cormorant Garamond', serif; font-size: 1.7rem; color: var(--cream); margin-bottom: 10px; }
@@ -190,18 +181,13 @@
   .footer-bottom { display: flex; align-items: center; justify-content: space-between; font-size: .7rem; flex-wrap: wrap; gap: 8px; }
   .footer-tagline { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: .92rem; color: rgba(245,240,232,.3); }
 
-  /* ── ANIMAÇÕES ── */
   @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
   .fade-in { opacity: 0; animation: fadeUp .7s ease forwards; }
   .delay-1 { animation-delay: .1s; } .delay-2 { animation-delay: .22s; } .delay-3 { animation-delay: .34s; }
 
-  /* ── TOAST ── */
   .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(80px); background: var(--olive-dark); color: var(--cream); padding: 13px 24px; border-radius: 3px; font-size: .82rem; opacity: 0; transition: all .35s; z-index: 9999; white-space: nowrap; }
   .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
 
-  /* ══════════════════════════════════════
-     CARRINHO DRAWER
-  ══════════════════════════════════════ */
   .cart-overlay { position: fixed; inset: 0; background: rgba(58,50,40,.4); z-index: 300; opacity: 0; pointer-events: none; transition: opacity .3s; }
   .cart-overlay.open { opacity: 1; pointer-events: all; }
   .cart-drawer {
@@ -224,11 +210,11 @@
   .cart-close:hover { color: var(--terracota); }
   .cart-body { flex: 1; overflow-y: auto; padding: 0; }
   .cart-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; padding: 48px 32px; text-align: center; gap: 12px; }
-  .cart-empty-icon { font-size: 3rem; opacity: .3; }
+  .cart-empty-icon { opacity: .3; }
   .cart-empty-text { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; color: var(--text-light); }
   .cart-empty-sub { font-size: .8rem; color: var(--text-light); opacity: .7; }
   .cart-item { display: flex; gap: 16px; align-items: flex-start; padding: 20px 28px; border-bottom: 1px solid rgba(223,201,168,.3); }
-  .cart-item-img { width: 64px; height: 64px; border-radius: 3px; display: flex; align-items: center; justify-content: center; font-size: 2rem; flex-shrink: 0; }
+  .cart-item-img { width: 64px; height: 64px; border-radius: 3px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .cart-item-info { flex: 1; min-width: 0; }
   .cart-item-name { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; color: var(--olive-dark); margin-bottom: 4px; }
   .cart-item-price { font-size: .82rem; color: var(--text-light); margin-bottom: 10px; }
@@ -254,9 +240,6 @@
   .cart-clear { display: block; width: 100%; margin-top: 10px; padding: 10px; background: none; border: 1px solid var(--beige); color: var(--text-light); font-family: 'Jost', sans-serif; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; cursor: pointer; border-radius: 2px; transition: all .2s; }
   .cart-clear:hover { border-color: var(--terracota); color: var(--terracota); }
 
-  /* ══════════════════════════════════════
-     RESPONSIVO
-  ══════════════════════════════════════ */
   @media (max-width: 1100px) {
     nav { padding: 14px 32px; }
     .nav-links { gap: 20px; }
@@ -271,13 +254,11 @@
     .nav-cta { display: none; }
     .hamburger { display: flex; }
     nav { padding: 14px 24px; }
-
     .hero { grid-template-columns: 1fr; min-height: auto; }
     .hero-left { padding: 60px 32px 48px; order: 1; }
     .hero-right { order: 2; min-height: 300px; }
     .hero-title { font-size: clamp(2.4rem, 8vw, 3.6rem); }
     .hero-sub { max-width: 100%; }
-
     .products-grid { grid-template-columns: repeat(2,1fr); }
     .sobre-grid { grid-template-columns: 1fr; gap: 40px; }
     .sobre-visual { height: 320px; }
@@ -306,8 +287,141 @@
     .toast { font-size: .75rem; padding: 11px 18px; white-space: normal; text-align: center; max-width: 88vw; }
   }
 </style>
-</head>
-<body>
+
+<!-- SVG Icons definidos como símbolos reutilizáveis -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <defs>
+
+    <!-- 👡 Sandália (rasteirinha / sandália) -->
+    <symbol id="icon-sandalia" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <!-- sola -->
+        <path d="M8 44 Q8 50 20 51 L52 51 Q58 51 58 46 L58 42 Q58 38 52 38 L12 38 Q8 38 8 44Z" stroke-width="2.2" fill="currentColor" fill-opacity=".18"/>
+        <!-- tira principal diagonal -->
+        <path d="M16 38 Q24 28 38 24" stroke-width="2.5"/>
+        <!-- tira do tornozelo -->
+        <path d="M34 22 Q44 20 50 26 Q54 30 52 38" stroke-width="2.5"/>
+        <!-- laço/tira fina decorativa -->
+        <path d="M38 24 Q42 22 46 24" stroke-width="2"/>
+        <!-- detalhe sola -->
+        <line x1="14" y1="46" x2="50" y2="46" stroke-width="1.5" stroke-opacity=".4"/>
+      </g>
+    </symbol>
+
+    <!-- 👠 Scarpin (salto alto) -->
+    <symbol id="icon-scarpin" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <!-- corpo do sapato -->
+        <path d="M10 36 Q10 28 18 24 Q28 20 40 22 Q50 24 54 32 L54 38 Q54 42 48 42 L14 42 Q10 42 10 38Z" stroke-width="2.2" fill="currentColor" fill-opacity=".18"/>
+        <!-- salto -->
+        <path d="M14 42 L10 58 L16 58 L18 42" stroke-width="2.2"/>
+        <!-- sola frente -->
+        <path d="M46 42 L52 44 Q56 44 56 42" stroke-width="2"/>
+        <!-- bico -->
+        <path d="M46 42 Q52 40 54 36" stroke-width="2"/>
+        <!-- detalhe tira bico -->
+        <path d="M28 22 Q30 18 38 20" stroke-width="2"/>
+      </g>
+    </symbol>
+
+    <!-- 👜 Bolsa tote / bolsa de mão -->
+    <symbol id="icon-bolsa" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <!-- corpo da bolsa -->
+        <rect x="10" y="26" width="44" height="32" rx="3" stroke-width="2.2" fill="currentColor" fill-opacity=".18"/>
+        <!-- alça esquerda -->
+        <path d="M18 26 Q18 14 26 12 Q32 10 38 12 Q46 14 46 26" stroke-width="2.5"/>
+        <!-- fecho/zipper -->
+        <line x1="18" y1="34" x2="46" y2="34" stroke-width="1.8"/>
+        <!-- puxador do zíper -->
+        <circle cx="32" cy="34" r="2.5" stroke-width="1.8"/>
+        <!-- bolso frontal -->
+        <rect x="22" y="38" width="20" height="14" rx="2" stroke-width="1.6"/>
+      </g>
+    </symbol>
+
+    <!-- 👛 Clutch / carteira -->
+    <symbol id="icon-clutch" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <!-- corpo clutch horizontal -->
+        <rect x="6" y="20" width="52" height="30" rx="4" stroke-width="2.2" fill="currentColor" fill-opacity=".18"/>
+        <!-- aba superior -->
+        <path d="M6 32 Q6 20 18 20 L46 20 Q58 20 58 32" stroke-width="2" fill="currentColor" fill-opacity=".12"/>
+        <!-- fecho dourado central -->
+        <rect x="27" y="33" width="10" height="6" rx="3" stroke-width="2"/>
+        <!-- linha aba -->
+        <line x1="6" y1="32" x2="58" y2="32" stroke-width="1.5" stroke-opacity=".5"/>
+      </g>
+    </symbol>
+
+    <!-- 🎒 Mochila -->
+    <symbol id="icon-mochila" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <!-- corpo -->
+        <rect x="14" y="22" width="36" height="36" rx="6" stroke-width="2.2" fill="currentColor" fill-opacity=".18"/>
+        <!-- alças -->
+        <path d="M22 22 Q22 10 32 10 Q42 10 42 22" stroke-width="2.5"/>
+        <!-- bolso frontal -->
+        <rect x="20" y="34" width="24" height="16" rx="3" stroke-width="1.8"/>
+        <!-- puxador zíper bolso -->
+        <line x1="30" y1="34" x2="34" y2="34" stroke-width="2"/>
+        <!-- alça lateral de carregar -->
+        <path d="M32 10 L32 6" stroke-width="2"/>
+        <path d="M28 6 L36 6" stroke-width="2"/>
+      </g>
+    </symbol>
+
+    <!-- 💬 Balão de chat / WhatsApp -->
+    <symbol id="icon-chat" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <!-- balão principal -->
+        <path d="M8 12 Q8 8 12 8 L52 8 Q56 8 56 12 L56 38 Q56 42 52 42 L20 42 L10 54 L12 42 Q8 42 8 38Z" stroke-width="2.2" fill="currentColor" fill-opacity=".18"/>
+        <!-- linhas de texto dentro do balão -->
+        <line x1="18" y1="22" x2="46" y2="22" stroke-width="2"/>
+        <line x1="18" y1="30" x2="38" y2="30" stroke-width="2"/>
+      </g>
+    </symbol>
+
+    <!-- 📸 Câmera / Instagram -->
+    <symbol id="icon-camera" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <!-- corpo da câmera -->
+        <rect x="6" y="18" width="52" height="36" rx="5" stroke-width="2.2" fill="currentColor" fill-opacity=".18"/>
+        <!-- lente -->
+        <circle cx="32" cy="36" r="10" stroke-width="2.2"/>
+        <!-- lente interna -->
+        <circle cx="32" cy="36" r="5" stroke-width="1.8"/>
+        <!-- flash / visor -->
+        <rect x="22" y="10" width="20" height="8" rx="3" stroke-width="2"/>
+        <!-- botão superior -->
+        <circle cx="48" cy="28" r="3" stroke-width="1.8"/>
+      </g>
+    </symbol>
+
+    <!-- 🛍️ Sacola de compras -->
+    <symbol id="icon-sacola" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <!-- corpo da sacola -->
+        <path d="M10 24 L8 56 Q8 58 10 58 L54 58 Q56 58 56 56 L54 24Z" stroke-width="2.2" fill="currentColor" fill-opacity=".18"/>
+        <!-- borda superior -->
+        <line x1="10" y1="24" x2="54" y2="24" stroke-width="2"/>
+        <!-- alças -->
+        <path d="M20 24 Q20 10 32 10 Q44 10 44 24" stroke-width="2.5"/>
+        <!-- logo / detalhe central -->
+        <path d="M24 40 Q32 48 40 40" stroke-width="2"/>
+      </g>
+    </symbol>
+
+    <!-- + ícone de adicionar ao carrinho -->
+    <symbol id="icon-plus" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2">
+        <line x1="12" y1="5" x2="12" y2="19"/>
+        <line x1="5" y1="12" x2="19" y2="12"/>
+      </g>
+    </symbol>
+
+  </defs>
+</svg>
 
 <!-- NAV -->
 <nav id="navbar">
@@ -322,7 +436,7 @@
   </ul>
   <div class="nav-right">
     <button class="nav-cart-btn" onclick="toggleCart()" aria-label="Carrinho">
-      🛍️
+      <svg width="24" height="24" style="display:block;color:var(--olive-dark)"><use href="#icon-sacola"/></svg>
       <span class="cart-badge" id="cartBadge">0</span>
     </button>
     <a href="https://wa.me/5500000000000" class="nav-cta">WhatsApp</a>
@@ -340,7 +454,10 @@
   <a href="#mochilas" onclick="closeMenu()">Mochilas</a>
   <a href="#sobre" onclick="closeMenu()">Sobre</a>
   <a href="#contato" onclick="closeMenu()">Contato</a>
-  <a href="https://wa.me/5500000000000" target="_blank">💬 WhatsApp</a>
+  <a href="https://wa.me/5500000000000" target="_blank">
+    <svg width="16" height="16" style="vertical-align:middle;margin-right:6px;color:var(--olive)"><use href="#icon-chat"/></svg>
+    WhatsApp
+  </a>
 </div>
 
 <!-- HERO -->
@@ -373,31 +490,39 @@
   <div class="lancamentos-banner">
     <div class="launch-card">
       <div class="launch-badge">Novo</div>
-      <div class="launch-icon">👡</div>
+      <div class="launch-icon">
+        <svg width="44" height="44" style="color:rgba(245,240,232,.85)"><use href="#icon-sandalia"/></svg>
+      </div>
       <div class="launch-name">Sandália Flore</div>
       <div class="launch-price">R$ 189,90</div>
-      <button class="launch-add-btn" onclick="addCart('Sandália Flore','👡','color-terra',189.90)">+ Adicionar</button>
+      <button class="launch-add-btn" onclick="addCart('Sandália Flore','sandalia','color-terra',189.90)">+ Adicionar</button>
     </div>
     <div class="launch-card">
       <div class="launch-badge">Novo</div>
-      <div class="launch-icon">👜</div>
+      <div class="launch-icon">
+        <svg width="44" height="44" style="color:rgba(245,240,232,.85)"><use href="#icon-bolsa"/></svg>
+      </div>
       <div class="launch-name">Bolsa Sienna</div>
       <div class="launch-price">R$ 249,90</div>
-      <button class="launch-add-btn" onclick="addCart('Bolsa Sienna','👜','color-olive',249.90)">+ Adicionar</button>
+      <button class="launch-add-btn" onclick="addCart('Bolsa Sienna','bolsa','color-olive',249.90)">+ Adicionar</button>
     </div>
     <div class="launch-card">
       <div class="launch-badge">Novo</div>
-      <div class="launch-icon">🎒</div>
+      <div class="launch-icon">
+        <svg width="44" height="44" style="color:rgba(245,240,232,.85)"><use href="#icon-mochila"/></svg>
+      </div>
       <div class="launch-name">Mochila Terra</div>
       <div class="launch-price">R$ 319,90</div>
-      <button class="launch-add-btn" onclick="addCart('Mochila Terra','🎒','color-brown',319.90)">+ Adicionar</button>
+      <button class="launch-add-btn" onclick="addCart('Mochila Terra','mochila','color-brown',319.90)">+ Adicionar</button>
     </div>
     <div class="launch-card">
       <div class="launch-badge">Novo</div>
-      <div class="launch-icon">👠</div>
+      <div class="launch-icon">
+        <svg width="44" height="44" style="color:rgba(245,240,232,.85)"><use href="#icon-scarpin"/></svg>
+      </div>
       <div class="launch-name">Scarpin Olive</div>
       <div class="launch-price">R$ 229,90</div>
-      <button class="launch-add-btn" onclick="addCart('Scarpin Olive','👠','color-sage',229.90)">+ Adicionar</button>
+      <button class="launch-add-btn" onclick="addCart('Scarpin Olive','scarpin','color-sage',229.90)">+ Adicionar</button>
     </div>
   </div>
 </section>
@@ -410,38 +535,50 @@
   </div>
   <div class="products-grid">
     <div class="product-card">
-      <div class="card-image color-beige">👡</div>
+      <div class="card-image color-beige">
+        <svg width="100" height="100" style="color:rgba(90,68,48,.55)"><use href="#icon-sandalia"/></svg>
+      </div>
       <div class="card-body">
         <div class="card-category">Sandálias</div>
         <div class="card-name">Sandália Naturelle</div>
         <div class="card-desc">Tira em couro legítimo, palmilha anatômica e solado antiderrapante. Disponível em bege, caramelo e off-white.</div>
         <div class="card-footer">
           <span class="card-price">R$ 159,90</span>
-          <button class="card-btn" onclick="addCart('Sandália Naturelle','👡','color-beige',159.90)" title="Adicionar ao carrinho">+</button>
+          <button class="card-btn" onclick="addCart('Sandália Naturelle','sandalia','color-beige',159.90)" title="Adicionar ao carrinho">
+            <svg width="18" height="18" style="color:white"><use href="#icon-plus"/></svg>
+          </button>
         </div>
       </div>
     </div>
     <div class="product-card">
-      <div class="card-image color-terra">👡</div>
+      <div class="card-image color-terra">
+        <svg width="100" height="100" style="color:rgba(255,240,230,.75)"><use href="#icon-sandalia"/></svg>
+      </div>
       <div class="card-body">
         <div class="card-category">Sandálias</div>
         <div class="card-name">Rasteirinha Dune</div>
         <div class="card-desc">Design minimalista com tira única e fivela dourada. Perfeita para looks casuais e despojados.</div>
         <div class="card-footer">
           <span class="card-price">R$ 119,90</span>
-          <button class="card-btn" onclick="addCart('Rasteirinha Dune','👡','color-terra',119.90)">+</button>
+          <button class="card-btn" onclick="addCart('Rasteirinha Dune','sandalia','color-terra',119.90)">
+            <svg width="18" height="18" style="color:white"><use href="#icon-plus"/></svg>
+          </button>
         </div>
       </div>
     </div>
     <div class="product-card">
-      <div class="card-image color-brown">👠</div>
+      <div class="card-image color-brown">
+        <svg width="100" height="100" style="color:rgba(255,240,220,.75)"><use href="#icon-scarpin"/></svg>
+      </div>
       <div class="card-body">
         <div class="card-category">Sandálias</div>
         <div class="card-name">Sandália Meia-Pata Lume</div>
         <div class="card-desc">Salto bloco de 5cm com acabamento em couro envelhecido. Elegante e confortável para o dia inteiro.</div>
         <div class="card-footer">
           <span class="card-price">R$ 199,90</span>
-          <button class="card-btn" onclick="addCart('Sandália Lume','👠','color-brown',199.90)">+</button>
+          <button class="card-btn" onclick="addCart('Sandália Lume','scarpin','color-brown',199.90)">
+            <svg width="18" height="18" style="color:white"><use href="#icon-plus"/></svg>
+          </button>
         </div>
       </div>
     </div>
@@ -456,38 +593,50 @@
   </div>
   <div class="products-grid">
     <div class="product-card">
-      <div class="card-image color-olive">👜</div>
+      <div class="card-image color-olive">
+        <svg width="100" height="100" style="color:rgba(245,240,232,.7)"><use href="#icon-bolsa"/></svg>
+      </div>
       <div class="card-body">
         <div class="card-category">Bolsas</div>
         <div class="card-name">Tote Forêt</div>
         <div class="card-desc">Bolsa tote estruturada em material premium, com alças duplas e bolso interno com zíper. Verde oliva.</div>
         <div class="card-footer">
           <span class="card-price">R$ 289,90</span>
-          <button class="card-btn" onclick="addCart('Tote Forêt','👜','color-olive',289.90)">+</button>
+          <button class="card-btn" onclick="addCart('Tote Forêt','bolsa','color-olive',289.90)">
+            <svg width="18" height="18" style="color:white"><use href="#icon-plus"/></svg>
+          </button>
         </div>
       </div>
     </div>
     <div class="product-card">
-      <div class="card-image color-beige">👛</div>
+      <div class="card-image color-beige">
+        <svg width="100" height="100" style="color:rgba(90,68,48,.55)"><use href="#icon-clutch"/></svg>
+      </div>
       <div class="card-body">
         <div class="card-category">Bolsas</div>
         <div class="card-name">Clutch Ivory</div>
         <div class="card-desc">Clutch em couro sintético nude, fecho de pressão com acabamento dourado. Ideal para ocasiões especiais.</div>
         <div class="card-footer">
           <span class="card-price">R$ 149,90</span>
-          <button class="card-btn" onclick="addCart('Clutch Ivory','👛','color-beige',149.90)">+</button>
+          <button class="card-btn" onclick="addCart('Clutch Ivory','clutch','color-beige',149.90)">
+            <svg width="18" height="18" style="color:white"><use href="#icon-plus"/></svg>
+          </button>
         </div>
       </div>
     </div>
     <div class="product-card">
-      <div class="card-image color-terra">👜</div>
+      <div class="card-image color-terra">
+        <svg width="100" height="100" style="color:rgba(255,240,230,.75)"><use href="#icon-bolsa"/></svg>
+      </div>
       <div class="card-body">
         <div class="card-category">Bolsas</div>
         <div class="card-name">Shoulder Bag Terra</div>
         <div class="card-desc">Bolsa transversal em terracota com alça regulável. Compartimento principal e bolso frontal com zíper.</div>
         <div class="card-footer">
           <span class="card-price">R$ 219,90</span>
-          <button class="card-btn" onclick="addCart('Shoulder Bag Terra','👜','color-terra',219.90)">+</button>
+          <button class="card-btn" onclick="addCart('Shoulder Bag Terra','bolsa','color-terra',219.90)">
+            <svg width="18" height="18" style="color:white"><use href="#icon-plus"/></svg>
+          </button>
         </div>
       </div>
     </div>
@@ -502,38 +651,50 @@
   </div>
   <div class="products-grid">
     <div class="product-card">
-      <div class="card-image color-sage">🎒</div>
+      <div class="card-image color-sage">
+        <svg width="100" height="100" style="color:rgba(245,242,235,.72)"><use href="#icon-mochila"/></svg>
+      </div>
       <div class="card-body">
         <div class="card-category">Mochilas</div>
         <div class="card-name">Mochila Sage</div>
         <div class="card-desc">Mochila em nylon premium verde-sálvia, com alças almofadadas e compartimento para notebook até 14".</div>
         <div class="card-footer">
           <span class="card-price">R$ 339,90</span>
-          <button class="card-btn" onclick="addCart('Mochila Sage','🎒','color-sage',339.90)">+</button>
+          <button class="card-btn" onclick="addCart('Mochila Sage','mochila','color-sage',339.90)">
+            <svg width="18" height="18" style="color:white"><use href="#icon-plus"/></svg>
+          </button>
         </div>
       </div>
     </div>
     <div class="product-card">
-      <div class="card-image color-brown">🎒</div>
+      <div class="card-image color-brown">
+        <svg width="100" height="100" style="color:rgba(255,240,220,.75)"><use href="#icon-mochila"/></svg>
+      </div>
       <div class="card-body">
         <div class="card-category">Mochilas</div>
         <div class="card-name">Mini Mochila Caramelo</div>
         <div class="card-desc">Mochila compacta em couro sintético caramelo, fecho de zíper duplo e bolso frontal. Leve e estilosa.</div>
         <div class="card-footer">
           <span class="card-price">R$ 259,90</span>
-          <button class="card-btn" onclick="addCart('Mini Mochila Caramelo','🎒','color-brown',259.90)">+</button>
+          <button class="card-btn" onclick="addCart('Mini Mochila Caramelo','mochila','color-brown',259.90)">
+            <svg width="18" height="18" style="color:white"><use href="#icon-plus"/></svg>
+          </button>
         </div>
       </div>
     </div>
     <div class="product-card">
-      <div class="card-image color-olive">🎒</div>
+      <div class="card-image color-olive">
+        <svg width="100" height="100" style="color:rgba(245,240,232,.7)"><use href="#icon-mochila"/></svg>
+      </div>
       <div class="card-body">
         <div class="card-category">Mochilas</div>
         <div class="card-name">Mochila Viagem Olive</div>
         <div class="card-desc">Mochila de viagem 25L em verde oliva, com cadeado TSA e bolso anti-furto integrado.</div>
         <div class="card-footer">
           <span class="card-price">R$ 489,90</span>
-          <button class="card-btn" onclick="addCart('Mochila Viagem Olive','🎒','color-olive',489.90)">+</button>
+          <button class="card-btn" onclick="addCart('Mochila Viagem Olive','mochila','color-olive',489.90)">
+            <svg width="18" height="18" style="color:white"><use href="#icon-plus"/></svg>
+          </button>
         </div>
       </div>
     </div>
@@ -588,11 +749,15 @@
       <h3>Estamos aqui para você</h3>
       <p>Dúvidas sobre produtos, tamanhos, trocas ou entregas? Entre em contato pelos nossos canais.</p>
       <a href="https://wa.me/5500000000000" class="contato-link" target="_blank">
-        <div class="contato-link-icon bg-green">💬</div>
+        <div class="contato-link-icon bg-green">
+          <svg width="22" height="22" style="color:white"><use href="#icon-chat"/></svg>
+        </div>
         <div class="contato-link-text"><strong>WhatsApp</strong><span>Atendimento rápido e personalizado</span></div>
       </a>
       <a href="https://instagram.com/passos.charme" class="contato-link" target="_blank">
-        <div class="contato-link-icon bg-insta">📸</div>
+        <div class="contato-link-icon bg-insta">
+          <svg width="22" height="22" style="color:white"><use href="#icon-camera"/></svg>
+        </div>
         <div class="contato-link-text"><strong>Instagram</strong><span>@passos&charme — siga e inspire-se</span></div>
       </a>
     </div>
@@ -652,7 +817,9 @@
   </div>
   <div class="cart-body" id="cartBody">
     <div class="cart-empty">
-      <div class="cart-empty-icon">🛍️</div>
+      <div class="cart-empty-icon">
+        <svg width="56" height="56" style="color:var(--text-light)"><use href="#icon-sacola"/></svg>
+      </div>
       <div class="cart-empty-text">Seu carrinho está vazio</div>
       <div class="cart-empty-sub">Adicione produtos para continuar</div>
     </div>
@@ -664,19 +831,42 @@
     </div>
     <div class="cart-total-items" id="cartTotalItems"></div>
     <a href="#" class="cart-whatsapp-btn" id="cartWhatsappBtn" target="_blank">
-      💬 Finalizar pelo WhatsApp
+      <svg width="20" height="20" style="color:white"><use href="#icon-chat"/></svg>
+      Finalizar pelo WhatsApp
     </a>
     <button class="cart-clear" onclick="clearCart()">Limpar carrinho</button>
   </div>
 </div>
 
 <script>
-  // ── Nav scroll
+  // SVG inline map para usar no carrinho renderizado dinamicamente
+  const svgIcons = {
+    sandalia: `<svg width="36" height="36" style="color:currentColor"><use href="#icon-sandalia"/></svg>`,
+    scarpin:  `<svg width="36" height="36" style="color:currentColor"><use href="#icon-scarpin"/></svg>`,
+    bolsa:    `<svg width="36" height="36" style="color:currentColor"><use href="#icon-bolsa"/></svg>`,
+    clutch:   `<svg width="36" height="36" style="color:currentColor"><use href="#icon-clutch"/></svg>`,
+    mochila:  `<svg width="36" height="36" style="color:currentColor"><use href="#icon-mochila"/></svg>`,
+    sacola:   `<svg width="36" height="36" style="color:currentColor"><use href="#icon-sacola"/></svg>`,
+  };
+
+  const iconColors = {
+    'color-olive': 'rgba(245,240,232,.75)',
+    'color-terra': 'rgba(255,240,230,.75)',
+    'color-beige': 'rgba(90,68,48,.55)',
+    'color-brown': 'rgba(255,240,220,.75)',
+    'color-sage':  'rgba(245,242,235,.72)',
+    'color-cream': 'rgba(90,68,48,.45)',
+  };
+
+  function getCartItemSvg(iconKey, colorClass) {
+    const color = iconColors[colorClass] || 'rgba(245,240,232,.8)';
+    return `<svg width="36" height="36" style="color:${color}"><use href="#icon-${iconKey}"/></svg>`;
+  }
+
   window.addEventListener('scroll', () => {
     document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 40);
   });
 
-  // ── Hamburger menu
   function toggleMenu() {
     const h = document.getElementById('hamburger');
     const m = document.getElementById('mobileMenu');
@@ -688,7 +878,6 @@
     document.getElementById('mobileMenu').classList.remove('open');
   }
 
-  // ── Toast
   let toastTimer;
   function showToast(msg) {
     const t = document.getElementById('toast');
@@ -699,21 +888,17 @@
   }
   function sendForm() { showToast('✓  Mensagem enviada! Em breve entraremos em contato.'); }
 
-  // ══════════════════
-  // CARRINHO
-  // ══════════════════
   let cart = [];
 
-  function addCart(name, emoji, colorClass, price) {
+  function addCart(name, iconKey, colorClass, price) {
     const existing = cart.find(i => i.name === name);
     if (existing) {
       existing.qty++;
     } else {
-      cart.push({ name, emoji, colorClass, price, qty: 1 });
+      cart.push({ name, iconKey, colorClass, price, qty: 1 });
     }
     renderCart();
     showToast('✓  ' + name + ' adicionado ao carrinho!');
-    // Abre drawer brevemente para mostrar
     openCart();
   }
 
@@ -753,16 +938,15 @@
     const qty = getTotalQty();
     const price = getTotalPrice();
 
-    // Badge
     badge.textContent = qty;
     badge.classList.toggle('visible', qty > 0);
-
-    // Header count
     headerCount.textContent = qty === 0 ? '0 itens' : qty === 1 ? '1 item' : qty + ' itens';
 
     if (cart.length === 0) {
       body.innerHTML = `<div class="cart-empty">
-        <div class="cart-empty-icon">🛍️</div>
+        <div class="cart-empty-icon">
+          <svg width="56" height="56" style="color:var(--text-light)"><use href="#icon-sacola"/></svg>
+        </div>
         <div class="cart-empty-text">Seu carrinho está vazio</div>
         <div class="cart-empty-sub">Adicione produtos para continuar</div>
       </div>`;
@@ -774,17 +958,15 @@
     total.textContent = fmtPrice(price);
     totalItems.textContent = qty + (qty === 1 ? ' item' : ' itens') + ' selecionados';
 
-    // WhatsApp link
     const msg = '🛍️ *Olá, Passos & Charme!* Tenho interesse nos seguintes produtos:\n\n' +
       cart.map(i => `• ${i.name} (x${i.qty}) — ${fmtPrice(i.price * i.qty)}`).join('\n') +
       `\n\n*Total: ${fmtPrice(price)}*\n\nPoderia me ajudar?`;
     document.getElementById('cartWhatsappBtn').href =
       'https://wa.me/5500000000000?text=' + encodeURIComponent(msg);
 
-    // Items
     body.innerHTML = cart.map(item => `
       <div class="cart-item">
-        <div class="cart-item-img ${item.colorClass}">${item.emoji}</div>
+        <div class="cart-item-img ${item.colorClass}">${getCartItemSvg(item.iconKey, item.colorClass)}</div>
         <div class="cart-item-info">
           <div class="cart-item-name">${item.name}</div>
           <div class="cart-item-price">${fmtPrice(item.price)} / unid.</div>
@@ -815,7 +997,6 @@
     open ? closeCartDrawer() : openCart();
   }
 
-  // ── Fade in on scroll
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(e => {
       if (e.isIntersecting) {
@@ -832,8 +1013,10 @@
     observer.observe(el);
   });
 
-  // Init
   renderCart();
 </script>
 </body>
 </html>
+
+
+
